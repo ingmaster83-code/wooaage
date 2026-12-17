@@ -211,7 +211,7 @@ def page_about():
 <h2 class="group-title">🐲 띠·간지</h2><p class="lead">출생 연도에서 4를 뺀 값을 10과 12로 나눈 나머지로 천간(갑을병정무기경신임계)과 지지(자축인묘진사오미신유술해)를 정하고, 지지에 대응하는 12 동물이 띠입니다. 천간에 따라 청(갑·을)·적(병·정)·황(무·기)·백(경·신)·흑(임·계)을 붙였습니다. 양력 연도 기준이며 입춘·음력 설 이전 출생자의 띠 구분은 반영하지 않았습니다.</p>
 <h2 class="group-title">🗓️ 인생 이정표</h2><p class="lead">초등학교 입학은 출생연도+7년, 중학교 +13년, 고등학교 +16년, 대학수능 +18년, 대학 입학 +19년으로 가정했습니다. 병역판정검사는 만 19세가 되는 해, 청소년보호법상 성인은 연 19세가 되는 해, 국민연금 수급 개시는 출생연도별 61~65세(1969년생부터 65세), 기초연금은 만 65세를 기준으로 했습니다. 개인 사정과 제도 개정에 따라 달라질 수 있습니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">법령과 제도는 개정될 수 있어 공식 기관(법제처, 병무청, 국민연금공단 등)의 최신 안내를 확인하세요.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "계산 기준 — 나이·띠·인생 이정표", "우아나이가 사용하는 만 나이·세는 나이 정의와 띠·간지 계산, 인생 이정표 기준을 공개합니다.", body, None, [("홈", "/"), ("계산 기준", "/about/")]), "0.5")
 
@@ -221,7 +221,7 @@ def page_privacy():
 <p class="lead">우아나이(wooaage.wooahouse.com, 이하 “서비스”)는 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 계산기에 입력한 생년월일은 브라우저 안에서만 처리되고 서버로 전송되지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 21일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아나이 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
